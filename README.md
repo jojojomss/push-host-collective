@@ -1,7 +1,7 @@
 # Push Host Collective LLC
 
-A place for the Push Host Collective LLC project files.
+Project files for Push Host Collective LLC.
 
 ## Getting Started
 
-More details coming soon.
+Documentation and setup instructions coming soon.
